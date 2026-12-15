@@ -15,7 +15,7 @@ require (
 	webtyp.com/storage v0.2.9
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.6
-	webtyp.com/view v0.6.126
+	webtyp.com/view v0.6.127
 )
 
 require (
