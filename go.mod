@@ -3,7 +3,7 @@ module webtyp.com/appsecrets
 go 1.27.4
 
 require (
-	webtyp.com/crud v0.0.47
+	webtyp.com/crud v0.0.48
 	webtyp.com/crypto v0.0.34
 	webtyp.com/ddl v0.0.64
 	webtyp.com/fmt v1.0.5
@@ -22,7 +22,7 @@ require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/definitioncheck v0.0.16 // indirect
+	webtyp.com/definitioncheck v0.0.17 // indirect
 	webtyp.com/document v0.0.5 // indirect
 	webtyp.com/dom v0.13.41 // indirect
 	webtyp.com/escape v0.1.0 // indirect
