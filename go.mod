@@ -3,9 +3,9 @@ module webtyp.com/appsecrets
 go 1.27.4
 
 require (
-	webtyp.com/crud v0.0.48
+	webtyp.com/crud v0.0.49
 	webtyp.com/crypto v0.0.34
-	webtyp.com/ddl v0.0.64
+	webtyp.com/ddl v0.0.65
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.18
 	webtyp.com/lang v0.1.25
