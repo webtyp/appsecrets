@@ -3,19 +3,19 @@ module webtyp.com/appsecrets
 go 1.27.4
 
 require (
-	webtyp.com/crud v0.0.50
+	webtyp.com/crud v0.0.51
 	webtyp.com/crypto v0.0.34
 	webtyp.com/ddl v0.0.66
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.18
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.35
-	webtyp.com/orm v0.12.73
-	webtyp.com/router v0.5.25
+	webtyp.com/orm v0.12.74
+	webtyp.com/router v0.5.26
 	webtyp.com/storage v0.2.14
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.6
-	webtyp.com/view v0.6.128
+	webtyp.com/view v0.6.129
 )
 
 require (
